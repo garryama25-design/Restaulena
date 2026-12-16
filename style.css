@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#bloc1 img{
+    height: 110px;
+}
+#bloc1 ul{
+    display: flex;
+    list-style: none;
+}
+#bloc1 ul li a{
+    padding: 8px;
+    text-decoration: none;
+    color: #b5442c;
+}
+.header{
+    height: 110px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#bloc1 {
+    height: 110px;
+    border-bottom: 3px solid #b5442c;
+}
+#bloc2 {
+    height: 320px;
+    background-image: url(image/banniere.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+span{
+    color: #b5442c;
+    font-style: italic;
+}
+#bloc2 a{
+    text-decoration: none;
+    background-color: #b5442c;
+    padding: 10px;
+    color: white;
+}
+.container {
+    width: 80%;
+    margin: auto;
+}
+#bloc3 img{
+    width: 380px;
+    border-radius: 20px;
+    transition: all 1s ease;
+}
+#bloc3 img:hover{
+    transform: scale(1.2);
+}
+.Apropos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ap-text{
+    width: 420px;
+}
+.ap-text * {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+#bloc3{
+    height: 380px;
+    display: flex;
+    align-items: center;
+}
+#bloc4 img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card img {
+    width: 100;
+}
+.contenu{
+    padding: 15px;
+}
+.service{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card{
+    height: 280px;
+    border: 1px solid#ccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.ap-text * {
+    margin-bottom: 10px;
+    text-align: justify;
+}
